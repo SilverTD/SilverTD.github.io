@@ -32,13 +32,17 @@ Bây giờ chúng ta có thể rút ra một số suy luận ngay lập tức li
 - **Hệ quả**: Lagrangian $\mathcal{L}$ không thể phụ thuộc vào hướng của vận tốc $\vec{v}$. Nó chỉ có thể phụ thuộc vào **độ lớn** (hay bình phương độ lớn) của vận tốc, tức là $|\vec{v}|^2 = v^2$.
 
 Kết hợp 2 điều trên ta suy ra được dạng hàm của Lagrangian chỉ phụ thuộc vào bình phương vận tốc:
+
 $$
 \mathcal{L} = \mathcal{L}(v^2)
 $$
+
 Vì Lagrangian là độc lập với vector vị trí $\vec{r}$ nên ta có $\partial \mathcal{L}/\partial \vec{r} = 0$, và phương trình Lagrange:
+
 $$
 \frac{d}{dt}\frac{\partial \mathcal{L}}{\partial \vec{v}} = 0 \implies \vec{v} = \overrightarrow{const}
 $$
+
 Ta kết luận rằng, trong một hệ quy chiếu quán tính, các chuyển động tự do đều diễn ra với vận tốc không đều về cả độ lớn và hướng. Đây là <b>định luật về quán tính</b>.
 
 Nếu chúng ta xem xét, ngoài hệ quy chiếu quán tính, một hệ quy chiếu khác chuyển động thẳng đều so với hệ quy chiếu quán tính ban đầu, thì các định luật của chuyển động tự do trong hệ quy chiếu mới sẽ giống hệt với trong hệ quy chiếu ban đầu: chuyển động tự do vẫn diễn ra với vận tốc không đổi.
@@ -50,26 +54,34 @@ Cuộc thảo luận ở trên chỉ ra khá rõ ràng rằng hệ quy chiếu q
 Sự tương đương cơ học hoàn toàn giữa vô số các hệ quy chiếu như vậy cũng cho thấy rằng không có một "hệ quy chiếu tuyệt đối" nào được ưu tiên hơn các hệ quy chiếu khác.
 
 Tọa độ $\vec{r}$ và $\vec{r}'$ của một điểm cho trước trong hai hệ quy chiếu K và K' khác nhau, trong đó hệ quy chiếu sau chuyển động so với hệ quy chiếu trước với vận tốc $\vec{V}$, liên hệ với nhau bởi:
+
 $$
 \vec{r} = \vec{r}' + \vec{V}t
 $$
+
 Ở đây, ta đã ngầm hiểu rằng thời gian là giống nhau trong cả 2 hệ quy chiếu
+
 $$
 t = t'
 $$
+
 (Giả định rằng thời gian là tuyệt đối là một trong những nền tảng của cơ học cổ điển).
 Hai công thức trên được gọi là biến đổi Galileo. Nguyên lý tương đối của Galileo có thể được phát biểu rằng: các phương trình cơ học mô tả chuyển động không thay đổi (bất biến) khi ta thực hiện bất kỳ phép biến đổi nào thuộc loại này.
 ## Lagrangian cho một hạt tự do
 Bây giờ chúng ta sẽ đi tìm dạng Lagrangian, và đầu tiên ta sẽ xét trường hợp đơn giản nhất, đó là chuyển động tự do của một hạt trong hệ quy chiếu quán tính. Như ta đã thấy, Lagrangian trong trường hợp này chỉ phụ thuộc vào bình phương vận tốc. Để tìm dạng hàm này, ta cần sử dụng nguyên lý tương đối Galileo. Nếu một hệ quy chiếu quán tính $K$ di chuyển với một vận tốc vô cùng bé $\vec{\epsilon}$ đối với một hệ quy chiếu quán tính $K'$ khác, từ đó ta có vận tốc $\vec{v}' = \vec{v} + \vec{\epsilon}$. Vì các phương trình mô tả chuyển động phải có cùng dạng trong mỗi hệ quy chiếu quán tính, Lagrangian $\mathcal{L}(v^2)$ phải được chuyển đổi thành một hàm $\mathcal{L}'$ khác hàm $\mathcal{L}(v^2)$, nếu có, chỉ bởi một đạo hàm toàn phần theo thời gian của một hàm phụ thuộc tọa độ và thời gian.
 
 Ta có $\mathcal{L}' = \mathcal{L}(v'^2) = \mathcal{L}(v^2 + 2\vec{v} \cdot \vec{\epsilon} + \epsilon^2)$. Khai triển Taylor theo $\vec{\epsilon}$ và bỏ qua các bậc lớn hơn bậc 1, ta có được:
+
 $$
 \mathcal{L}(v'^2) = \mathcal{L}(v^2) + \frac{\partial L}{\partial v^2} 2\vec{v} \cdot \vec{\epsilon}
 $$
+
 Số hạng thứ hai là một đạo hàm toàn phần theo thời gian nếu nó là một hàm phụ thuộc tuyến tính vào vận tốc $\vec{v}$. Từ đây $\partial \mathcal{L}/ \partial v^2$ là không phụ thuộc vào vận tốc, Lagrangian trong trường hợp này tỉ lệ thuận với bình phương vận tốc:
+
 $$
 \mathcal{L} = \frac{1}{2}mv^2
 $$
+
 Thực tế là Lagrangian thuộc dạng này thỏa mãn nguyên lý tương đối Galileo đối với một vận tốc vô cùng bé, điều này cũng đúng đối với một vận tốc tương đối $\vec{V}$ hữu hạn của hệ quy chiếu $K'$ đối với $K$.
 
 > Hiểu đơn giản là Lagrangian có dạng như trên khi khai triển Taylor cho các bậc cao hơn (tức có thêm đạo hàm cấp 2, 3, 4,...) thì các đạo hàm này đều bằng 0, dẫn đến các số hạng bậc cao hơn sẽ tự động bị triệt tiêu chỉ còn số hạng bậc nhất.
@@ -77,10 +89,13 @@ Thực tế là Lagrangian thuộc dạng này thỏa mãn nguyên lý tương �
 $$
 \mathcal{L}' = \frac{1}{2}mv'^2 = \frac{1}{2}m(\vec{v} + \vec{V})^2 = \frac{1}{2}m(v^2 + 2\vec{v} \cdot \vec{V} + V^2)
 $$
+
 hoặc ta có thể viết dưới dạng:
+
 $$
 \mathcal{L}' = \mathcal{L} + \frac{d}{dt}\left( m\vec{r}\cdot\vec{V} + \frac{1}{2}mV^2t \right)
 $$
+
 Số hạng thứ 2 là đạo hàm toàn phần của một hàm $f(\vec{r}, t)$ do đó không ảnh hưởng đến dạng phương trình chuyển động của hệ.
 
 ### Ghi chú:
@@ -97,22 +112,29 @@ Tóm lại, ta làm việc với vận tốc $\epsilon \ll 1$ đầu tiên nhằ
 
 ## Áp dụng Lagrangian cho từng hệ tọa độ
 Có một trick lỏ theo như trong sách của Landau là:
+
 $$
 v^2 = \left( \frac{dl}{dt} \right)^2 = \frac{dl^2}{dt^2}
 $$
+
 Tuy nhiên, mình vẫn không thích cách dùng trick lỏ này lắm.
 ### 1. Hệ tọa độ Descartes
 Trong hệ tọa độ Descartes ta có vi phân quãng đường: $dl^2 = dx^2 + dy^2 + dz^2$:
+
 $$
 \mathcal{L} = \frac{1}{2}m(\dot{x}^2 + \dot{y}^2 + \dot{z}^2)
 $$
+
 ### 2. Hệ tọa độ trụ
 Trong hệ tọa độ trụ ta có vi phân quãng đường: $dl^2 = dr^2 + r^2d\phi^2 + dz^2$:
+
 $$
 \mathcal{L} = \frac{1}{2}m(\dot{r}^2 + r^2\dot{\phi}^2 + \dot{z}^2)
 $$
+
 ### 3. Hệ tọa độ cầu
 Trong hệ tọa độ trụ ta có vi phân quãng đường: $dl^2 = dr^2 + r^2d\theta^2 + r^2 sin^2\theta d\phi^2$:
+
 $$
 \mathcal{L} = \frac{1}{2}m(\dot{r}^2 + r^2\dot{\theta}^2 + r^2\dot{\phi}sin^2\theta)
 $$

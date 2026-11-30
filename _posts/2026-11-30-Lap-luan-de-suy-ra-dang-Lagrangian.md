@@ -6,7 +6,7 @@ description: Lập luận để suy ra dạng Lagrangian của một hạt tự 
 ## Mở đầu
 Hôm nay là ngày sinh nhật của mình :D (1/12/2026) và mình đã chính thức 19 tuổi, do đó mình muốn đăng một bài gì đó để lưu lại kỉ niệm này. Mình có lướt qua một số note cũ thì có các note cũ về vấn đề suy ra dạng hàm Lagrangian của một hạt tự do trong quá trình mình đọc cuốn <i>Mechanics (Course of theoretical physics, V. 1) của Landau - Lifshitz</i>.
 
-Đây là một bản ghi chú của mình trong quá trình mình học cơ học lý thuyết vào năm lớp 12, có một điều mình phải công nhận là cuốn này đọc rất khó hiểu, Landau viết sách rất ngắn gọn, cô đọng. Nếu phải ví dụ thì sách khác viết 5 trang thì Landau sẽ viết nó chỉ trong 5 dòng @@, cơ mà nếu cố gắng thì sẽ giải nén được hết thôi và khi đã hiểu rồi thì đó sẽ là một thành tựu rất lớn ^^.
+Đây là một bản ghi chép của mình trong quá trình mình tự học cơ học lý thuyết vào năm lớp 12, có một điều mình phải công nhận là cuốn này đọc rất khó hiểu, Landau viết sách rất ngắn gọn và cô đọng. Nếu phải minh họa thì một vấn đề sách khác sẽ phải viết ít nhất 5 trang, trong khi Landau sẽ viết nó chỉ trong 5 dòng @@, cơ mà nếu cố gắng thì sẽ giải nén được hết thôi và khi đã hiểu rồi thì đó sẽ là một thành tựu rất lớn ^^.
 
 ## Nguyên lý tương đối Galileo
 Để xem xét các hiện tượng cơ học cần phải chọn hệ quy chiếu. Các định luật chuyển động nói chung có dạng khác nhau đối với các hệ quy chiếu khác nhau. Khi một hệ quy chiếu tùy ý được chọn, có thể xảy ra trường hợp các quy luật điều chỉnh ngay cả những hiện tượng rất đơn giản cũng trở nên rất phức tạp. Vấn đề nảy sinh một cách tự nhiên là tìm ra một hệ quy chiếu trong đó các định luật cơ học có dạng đơn giản nhất.
@@ -29,7 +29,7 @@ Bây giờ chúng ta có thể rút ra một số suy luận ngay lập tức li
 
 **Tính đẳng hướng của không gian** (Isotropy of space):
 - Không gian trong hệ quy chiếu quán tính là **đẳng hướng**, nghĩa là không có hướng nào trong không gian được "ưu tiên" hơn hướng khác.
-- **Hệ quả**: Lagrangian $\mathcal{L}$ không thể phụ thuộc vào hướng của vận tốc $\vec{v}$. Nó chỉ có thể phụ thuộc vào **độ lớn** (hay bình phương độ lớn) của vận tốc, tức là $|\vec{v}|^2 = v^2$.
+- **Hệ quả**: Lagrangian $\mathcal{L}$ không thể phụ thuộc vào hướng của vận tốc $\vec{v}$. Nó chỉ có thể phụ thuộc vào **độ lớn** (hay bình phương độ lớn) của vận tốc, tức là $\lvert \vec{v} \rvert^2 = v^2$.
 
 Kết hợp 2 điều trên ta suy ra được dạng hàm của Lagrangian chỉ phụ thuộc vào bình phương vận tốc:
 
